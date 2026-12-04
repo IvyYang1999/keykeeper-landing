@@ -265,7 +265,8 @@ main { width: min(var(--max), calc(100% - 3rem)); margin: 0 auto; }
 .footer { display: flex; justify-content: space-between; align-items: center; gap: 1rem; flex-wrap: wrap; margin-top: 7rem; padding: 2rem 0 3rem; border-top: 1px solid var(--line); font-size: 0.85rem; color: var(--gray-light); }
 .footer-beta { flex-basis: 100%; max-width: 48rem; font-size: 0.8rem; line-height: 1.55; }
 .footer-beta a { color: var(--blue); font-weight: 500; }
-.footer div { display: flex; gap: 1.5rem; }
+.footer div { display: flex; flex-wrap: wrap; gap: 0.65rem 1.5rem; }
+.footer div a { white-space: nowrap; }
 .footer a:hover { color: var(--ink); }
 
 @media (max-width: 860px) {
