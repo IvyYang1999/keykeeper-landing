@@ -314,6 +314,7 @@ export default function Home() {
           <a href={githubUrl} target="_blank" rel="noreferrer">GitHub</a>
           <a href={`${githubUrl}/blob/main/LICENSE`} target="_blank" rel="noreferrer">{copy.footer.license}</a>
           <a href={`${docsUrl}/security`}>{copy.footer.security}</a>
+          <a href="https://discord.gg/7AAe8QQEqe" target="_blank" rel="noreferrer">Discord</a>
           <a href="mailto:support@keykeeper.dev">{copy.footer.support}</a>
         </div>
       </footer>
